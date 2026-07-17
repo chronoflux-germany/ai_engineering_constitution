@@ -4,7 +4,7 @@ Proven AI engineering focused on correctness, safety, verification, and operator
 
 *Deutsche Kurzfassung: [README.de.md](README.de.md)*
 
-This repository ships **DEF v4.1** — the Deterministic Execution Framework: a complete, gated lifecycle for AI-driven engineering work. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
+This repository ships **DEF v4.1** — the Deterministic Execution Framework: operational discipline for AI-driven engineering, as a complete, gated lifecycle. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
 
 ```
 SOURCE                    PLAN                     EXECUTION                DELIVERY
@@ -60,8 +60,12 @@ Planning fixes the objective source (spec > issue > free text), clears ambiguity
 
 ## Provenance
 
-DEF grew out of production use and was hardened through multiple rounds of adversarial multi-agent review: independent finder/verifier panels hunted contradictions (state-machine dead ends, crash-window gaps, authorization circularities, counter-laundering paths), and every confirmed finding was fixed and re-verified before release. Known, accepted limitations are documented as such in the framework files rather than hidden.
+Built and battle-tested at [talentpark.tech](https://www.talentpark.tech) — where controlled execution is the product promise, this is the engineering constitution behind it. DEF grew out of production use and was hardened through multiple rounds of adversarial multi-agent review: independent finder/verifier panels hunted contradictions (state-machine dead ends, crash-window gaps, authorization circularities, counter-laundering paths), and every confirmed finding was fixed and re-verified before release. Known, accepted limitations are documented as such in the framework files rather than hidden.
 
 ## License
 
 See [LICENSE](LICENSE).
+
+---
+
+Maintained by Tommy Sauermann — AI Systems & Infrastructure, [talentpark.tech](https://www.talentpark.tech)

@@ -2,7 +2,7 @@
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
 
-Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: einen vollständigen, durch Gates abgesicherten Lebenszyklus für KI-gestützte Engineering-Arbeit. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
+Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: operative Disziplin für KI-gestützte Engineering-Arbeit, als vollständiger, durch Gates abgesicherter Lebenszyklus. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
 
 ```
 QUELLE                    PLAN                      AUSFÜHRUNG                DELIVERY
@@ -70,3 +70,7 @@ Beide Adapter sind inhaltsidentisch — mechanisch bewiesen durch `python3 scrip
 25. Kurz: anhalten können, beweisen müssen, ehrlich Buch führen, jeden Run abschließen — `done` ist ein Beleg, kein Gefühl.
 
 Details, Vertrag und Verfassung: [README.md](README.md) · [ESSENCE.md](ESSENCE.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)
+
+---
+
+Entwickelt und im Produktionseinsatz erprobt bei [talentpark.tech](https://www.talentpark.tech). Maintainer: Tommy Sauermann — AI Systems & Infrastructure.
