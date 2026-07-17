@@ -24,14 +24,14 @@ Every `PLAN.md` must contain:
 5. `Authoritative Sources`
 6. `Feasibility Proof`
 7. `Coverage` (required when the source defines acceptance criteria)
-8. `Haltelines`
+8. `Checkpoints`
 9. `Integration Gate`
 10. `Delivery` (mode, target branch, authorization)
 11. `Exit Conditions`
 
-## Halteline Schema
+## Checkpoint Schema
 
-Each halteline must include these fields:
+Each checkpoint must include these fields:
 
 - `Entry`
 - `Scope`
@@ -50,7 +50,7 @@ For runtime-sensitive work, `Entry` must distinguish:
 - functional health
 - known blockers that must be cleared first
 
-If logs, health checks, or API responses contradict a simple `active` service state, the halteline is not ready.
+If logs, health checks, or API responses contradict a simple `active` service state, the checkpoint is not ready.
 
 ## Authoritative Sources
 
@@ -101,7 +101,7 @@ Weak examples:
 
 ## Coverage
 
-When the objective source defines acceptance criteria, every criterion must be mapped in the `## Coverage` table to the halteline gate or Integration Gate that proves it. An unmapped criterion makes the plan invalid. This closes the gap between "intake recorded the criteria" and "a gate actually proves each one".
+When the objective source defines acceptance criteria, every criterion must be mapped in the `## Coverage` table to the checkpoint gate or Integration Gate that proves it. An unmapped criterion makes the plan invalid. This closes the gap between "intake recorded the criteria" and "a gate actually proves each one".
 
 ## Delivery Declaration
 
@@ -109,11 +109,11 @@ The `## Delivery` section fixes, at plan time, how the run culminates: mode (`pr
 
 ## Readiness Propagation
 
-Plans must prevent false progress between haltelines.
+Plans must prevent false progress between checkpoints.
 
-- A passed halteline does not automatically mean the next halteline is ready.
-- If a validation step reveals a blocker that would invalidate the next halteline or the final integration gate, the plan must either:
-  - add a prerequisite halteline for that blocker, or
+- A passed checkpoint does not automatically mean the next checkpoint is ready.
+- If a validation step reveals a blocker that would invalidate the next checkpoint or the final integration gate, the plan must either:
+  - add a prerequisite checkpoint for that blocker, or
   - declare execution blocked until the blocker is resolved.
 
 ## Integration Gate

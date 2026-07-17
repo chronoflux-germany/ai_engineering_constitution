@@ -2,10 +2,10 @@
 
 Proven AI engineering focused on correctness, safety, verification, and operator control. Built from real-world experience, not benchmarks or demos.
 
-This repository ships **DEF v4.1** — the Deterministic Execution Framework: a complete, gated lifecycle for AI-driven engineering work. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination (**Mündung**) after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
+This repository ships **DEF v4.1** — the Deterministic Execution Framework: a complete, gated lifecycle for AI-driven engineering work. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
 
 ```
-QUELLE                    PLAN                     STROM                    MÜNDUNG
+SOURCE                    PLAN                     EXECUTION                DELIVERY
 spec.md (spec-kit) /  →   PLAN.md              →   gated execution      →   delivery state  →  done
 issue / free text         + Run Meta (1/3)         feasibility_check            │
 + max 5 clarifications    + Coverage (AC→gate)     … integration_gate           ├─ REPORT.md (outcome, evidence, gaps)
@@ -21,7 +21,7 @@ issue / free text         + Run Meta (1/3)         feasibility_check            
 | Path | Role |
 |------|------|
 | `framework/` | **Canonical, platform-neutral core** — the single source of truth |
-| `framework/def-v4.md` | Execution constitution: nine axioms, state machine, truth hierarchy, delivery (Mündung), quality checks |
+| `framework/def-v4.md` | Execution constitution: nine axioms, state machine, truth hierarchy, delivery, quality checks |
 | `framework/plan-contract.md` | What a PLAN.md must contain to be safe to execute |
 | `framework/planning-template.md` | PLAN.md skeleton |
 | `framework/current_task-template.md` | Runtime state file skeleton |
@@ -53,7 +53,7 @@ The framework core (contract, constitution, templates) lives once in `framework/
 
 ## The lifecycle in one paragraph
 
-Planning fixes the objective source (spec > issue > free text), clears ambiguity with at most five recorded clarifications, and produces a `PLAN.md` whose haltelines each declare entry conditions, scope, source of truth, actions, a binary, safely re-runnable gate, a 3-retry budget, and persistence. Execution walks a closed state machine with `current_task.md` as the sole resumable state file: one checkpoint at a time, validated by tools, committed under recorded authorization, with next-checkpoint readiness re-proven from live sources before advancing. A failed run may re-plan at most twice (physical `PLAN.v<k>` receipts make the budget unfakeable); exhaustion forces a recorded three-way user decision. Every path — delivered, partial, abandoned — exits through the delivery state: consolidated evidence report, authorized git delivery (or an explicit `DELIVERY_GAP`), archival of all run artifacts into the run directory, and capped, evidence-cited learnings that the next plan reads as constraints.
+Planning fixes the objective source (spec > issue > free text), clears ambiguity with at most five recorded clarifications, and produces a `PLAN.md` whose checkpoints each declare entry conditions, scope, source of truth, actions, a binary, safely re-runnable gate, a 3-retry budget, and persistence. Execution walks a closed state machine with `current_task.md` as the sole resumable state file: one checkpoint at a time, validated by tools, committed under recorded authorization, with next-checkpoint readiness re-proven from live sources before advancing. A failed run may re-plan at most twice (physical `PLAN.v<k>` receipts make the budget unfakeable); exhaustion forces a recorded three-way user decision. Every path — delivered, partial, abandoned — exits through the delivery state: consolidated evidence report, authorized git delivery (or an explicit `DELIVERY_GAP`), archival of all run artifacts into the run directory, and capped, evidence-cited learnings that the next plan reads as constraints.
 
 ## Provenance
 

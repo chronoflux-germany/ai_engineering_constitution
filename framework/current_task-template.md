@@ -32,7 +32,7 @@ state: feasibility_check
 blocked_from: <state the block came from, or empty>
 
 ## Current Checkpoint
-id: HL1
+id: CP1
 entry: <what must already be true>
 scope: <module or files>
 gate: <objective validation command>
@@ -46,9 +46,9 @@ reason: <empty until needed>
 ## Known Live Blockers
 - <none or blocker + evidence>
 
-## Next Halteline Readiness
+## Next Checkpoint Readiness
 status: NOT_READY
-evidence: <live proof that the next halteline entry is satisfied, or the blocker that prevents it>
+evidence: <live proof that the next checkpoint entry is satisfied, or the blocker that prevents it>
 
 ## Quality Report
 | # | Check | Result | Evidence |
@@ -57,14 +57,14 @@ evidence: <live proof that the next halteline entry is satisfied, or the blocker
 | 2 | Build or syntax | NOT_RUN | not run yet |
 | 3 | Source verification | NOT_RUN | not run yet |
 | 4 | Documentation state | NOT_RUN | not run yet |
-| 5 | Next halteline readiness | NOT_RUN | not run yet |
+| 5 | Next checkpoint readiness | NOT_RUN | not run yet |
 | 6 | Persistence | NOT_RUN | not run yet |
 
 ## Persistence
 status: pending
 authorization: <yes|no>
 branch: <working branch>
-notes: <git checkpoint id, or one `PERSISTENCE_GAP: HL<n> - <reason>` line per affected halteline>
+notes: <persistence commit hash, or one `PERSISTENCE_GAP: CP<n> - <reason>` line per affected checkpoint>
 
 ## Delivery
 status: pending

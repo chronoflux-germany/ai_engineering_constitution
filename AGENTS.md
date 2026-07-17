@@ -3,9 +3,9 @@
 This repository defines the **Deterministic Execution Framework (DEF)**: substantial changes run as a gated lifecycle with objective evidence at every step, and every run ends in an archived, reported outcome — never in an open loop.
 
 ```
-QUELLE                 PLAN                    STROM                 MÜNDUNG
+SOURCE                 PLAN                    EXECUTION             DELIVERY
 spec / issue /    →    PLAN.md            →    gated execution   →   delivery state → done
-free-text intake       (haltelines, gates,     (state machine,       (REPORT.md, git delivery,
+free-text intake       (checkpoints, gates,     (state machine,       (REPORT.md, git delivery,
 + clarifications       coverage, delivery       bounded retries,      archive, learnings)
                        declaration)             truth hierarchy)
 ```

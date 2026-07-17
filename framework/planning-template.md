@@ -35,11 +35,11 @@ descoped_from: -
 
 | Criterion | Proven by |
 |-----------|-----------|
-| AC1: <criterion> | <HLn gate or Integration Gate> |
+| AC1: <criterion> | <CPn gate or Integration Gate> |
 
-## Haltelines
+## Checkpoints
 
-### HL1: <name>
+### CP1: <name>
 **Entry**
 <what must already be true, including functional readiness where relevant>
 
@@ -61,13 +61,13 @@ descoped_from: -
 - max 3 retries
 
 **Persistence**
-- git checkpoint after PASS (requires recorded commit authorization; branch: <working branch>)
+- persistence commit after PASS (requires recorded commit authorization; branch: <working branch>)
 - if unavailable: record `PERSISTENCE_GAP`
 
 **Exit Condition**
 - <when execution must stop and ask the user>
 
-### HL2: <name>
+### CP2: <name>
 **Entry**
 <what must already be true, including functional readiness where relevant>
 
@@ -88,7 +88,7 @@ descoped_from: -
 - max 3 retries
 
 **Persistence**
-- git checkpoint after PASS (requires recorded commit authorization; branch: <working branch>)
+- persistence commit after PASS (requires recorded commit authorization; branch: <working branch>)
 - if unavailable: record `PERSISTENCE_GAP`
 
 **Exit Condition**
@@ -96,7 +96,7 @@ descoped_from: -
 
 ## Integration Gate
 **Entry**
-- All haltelines passed; <what must be true to start the whole system>
+- All checkpoints passed; <what must be true to start the whole system>
 
 **Gate**
 1. `<command to start the relevant system or services; for deliverables with no startable runtime: invoke the deliverable via its strongest real consumption path instead>`
@@ -107,7 +107,7 @@ descoped_from: -
 - max 3 retries
 
 **Persistence**
-- git checkpoint after PASS (requires recorded commit authorization; branch: <working branch>)
+- persistence commit after PASS (requires recorded commit authorization; branch: <working branch>)
 - if unavailable: record `PERSISTENCE_GAP`
 
 **On PASS**
