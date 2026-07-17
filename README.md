@@ -28,14 +28,26 @@ issue / free text         + Run Meta (1/3)         feasibility_check            
 | `.cursor/rules/` | **Cursor adapter** — two Agent-Requested rules (`.mdc`) that operate the framework |
 | `.claude/skills/` | **Claude Code adapter** — the same two workflows as skills |
 | `AGENTS.md` | Always-on entry point: lifecycle summary and the seven non-negotiable invariants |
+| `CLAUDE.md` | One-line import of `AGENTS.md`, so Claude Code auto-loads the same always-on constitution Cursor does |
+| `scripts/check-parity.py` | Content-parity gate (see below) |
 
-The adapters are thin and behaviorally identical: the framework core (contract, constitution, templates) lives once in `framework/`; the adapters carry only the operating procedure and platform phrasing.
+## Content parity — a gate, not a promise
+
+Both platforms get **identical content**; only the format differs. This is an enforced invariant, DEF-style:
+
+```
+python3 scripts/check-parity.py
+```
+
+The gate strips frontmatter from each adapter pair, applies the exact whitelist of allowed platform phrasings (e.g. "skill"/"Skill tool" ↔ "rule"/`@Cursor Rules`), and requires a zero diff — plus platform-neutral `framework/` docs, identical trigger phrases in both frontmatters, and intact `@framework/` references. Any one-sided edit fails the gate. Run it before every push (or wire it into CI).
+
+The framework core (contract, constitution, templates) lives once in `framework/`; the adapters carry only the operating procedure and platform phrasing.
 
 ## Install into a project
 
-**Cursor** — copy `.cursor/rules/`, `framework/`, and `AGENTS.md` into the project root. The rules attach automatically when a request matches their description (or attach manually via `@Cursor Rules`).
+**Cursor** — copy `.cursor/rules/`, `framework/`, and `AGENTS.md` into the project root. The rules attach automatically when a request matches their description (or attach manually via `@Cursor Rules`); Cursor reads `AGENTS.md` natively.
 
-**Claude Code** — copy `.claude/skills/`, `framework/`, and `AGENTS.md` into the project root. Invoke via `/deterministic-planning` and `/deterministic-execution` (available from the next session).
+**Claude Code** — copy `.claude/skills/`, `framework/`, `AGENTS.md`, and `CLAUDE.md` into the project root. `CLAUDE.md` imports `AGENTS.md`, so the always-on constitution is identical to Cursor's. Invoke via `/deterministic-planning` and `/deterministic-execution` (available from the next session).
 
 **With [spec-kit](https://github.com/github/spec-kit)** — DEF composes upstream and downstream: `specs/NNN-slug/spec.md` is the highest-priority intake source, the run archives into the same feature directory, and `REPORT.md`'s constitution candidates feed `/speckit.constitution`. Exclusion rule: a feature directory containing `PLAN.md` is DEF-executed, one containing `tasks.md` is speckit-implemented — never both.
 
