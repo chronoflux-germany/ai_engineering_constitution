@@ -15,6 +15,8 @@ free-text intake       (checkpoints, gates,     (state machine,       (REPORT.md
 - **Plan** ("deterministic planning", "erstelle plan"): follow `.cursor/rules/deterministic-planning.mdc` (Cursor) or `.claude/skills/deterministic-planning/SKILL.md` (Claude Code). Contract: `framework/plan-contract.md`. Template: `framework/planning-template.md`.
 - **Execute** ("deterministic execution", "DEF", "nightshift", "führe plan aus"): follow `.cursor/rules/deterministic-execution.mdc` or `.claude/skills/deterministic-execution/SKILL.md`. Constitution: `framework/def-v4.md`. State file template: `framework/current_task-template.md`.
 
+The full distilled constitution: [ESSENCE.md](ESSENCE.md) — the invariants below are its operational core.
+
 ## Core invariants (non-negotiable)
 
 1. **Objective gates**: every step is validated by a non-human tool with a binary result — never "looks right".

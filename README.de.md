@@ -41,4 +41,32 @@ Freitext-Intake           + Run Meta (1/3)          feasibility_check           
 
 Beide Adapter sind inhaltsidentisch — mechanisch bewiesen durch `python3 scripts/check-parity.py`.
 
-Details, Vertrag und Verfassung: [README.md](README.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)
+## Die Essenz in 25 Sätzen
+
+1. Ein KI-Agent darf behaupten, was er will — zählen darf nur, was ein Werkzeug beweist.
+2. Deshalb ist jeder Schritt ein Checkpoint: eine Haltelinie, an der die Ausführung zwingend anhält und erst weiterfährt, wenn ein binäres Gate PASS sagt.
+3. „Sieht gut aus" ist kein Ergebnis.
+4. Wahrheit hat eine Rangordnung: Live-Abfrage vor Konfiguration vor Dokumentation — und eine Annahme ist niemals alleinige Grundlage.
+5. Ein Prozess, der läuft, ist nicht gesund; gesund ist, was Logs, Health-Checks und echte Requests bestätigen.
+6. Vor dem ersten Edit steht der Machbarkeitsbeweis: Ziel erreichbar, Abhängigkeiten vorhanden, Quellen erreichbar, Ziel widerspruchsfrei — sonst wird gefragt statt gebastelt.
+7. Geplant wird gegen eine fixierte Quelle — Spec vor Issue vor Freitext; Unklarheit wird mit höchstens fünf protokollierten Fragen getilgt, nicht mit stillen Annahmen.
+8. Der Plan ist ein Vertrag: Jeder Checkpoint deklariert Eintrittsbedingungen, Scope, Wahrheitsquelle, Aktionen, Gate, Retry-Budget, Persistenz und Abbruchbedingung.
+9. Jedes Akzeptanzkriterium ist einem Gate zugeordnet — ein Kriterium ohne Beweisort macht den Plan ungültig.
+10. Auch das Ende wird vor dem Anfang festgelegt: Liefermodus und Autorisierung stehen im Plan, damit nachts um drei niemand fragen muss.
+11. Ausgeführt wird ein Checkpoint nach dem anderen, ein atomarer Edit nach dem anderen, validiert nach jedem Schritt.
+12. Scheitert ein Gate: analysieren, gezielt fixen, erneut prüfen — höchstens dreimal, dann wird der Mensch gefragt.
+13. Ein bestandener Checkpoint macht den nächsten nicht bereit; Bereitschaft wird aus Live-Quellen neu bewiesen.
+14. Ein entdeckter Blocker wird niemals als Randnotiz mitgeschleppt.
+15. Der gesamte Laufzeitzustand lebt in einer einzigen Datei, die jederzeit den exakten Fortsetzungspunkt benennt — jeder Absturz ist deshalb nur eine Pause.
+16. Auch das Planen selbst ist begrenzt: drei Planversionen, physisch belegt durch archivierte Vorgänger — dann erzwingt das Framework eine protokollierte Nutzerentscheidung: Descope, Teilabnahme oder Abbruch.
+17. Zähler kann man fälschen, Dateien schwerer — Belege auf der Platte schlagen Behauptungen im Zustand.
+18. Am Ende steht der Vollbeweis: Das System startet, ein echter Pfad läuft, das beobachtete Verhalten entspricht dem Ziel — „Build grün" beweist nichts.
+19. Und selbst das genügt nicht: `done` ist ausschließlich durch das Delivery-Gate erreichbar.
+20. Delivery heißt: Bericht mit Evidenz je Checkpoint und Kriterium, autorisierte Git-Auslieferung oder ehrlich protokollierte Lücke, Archivierung des gesamten Runs, Learnings für den nächsten.
+21. Erfolg, Teilerfolg und Abbruch verlassen den Run durch dasselbe Gate — es gibt keine offene Schleife, in der ein Run wohnen könnte.
+22. Ehrlichkeit ist Pflicht: Unautorisierte Commits existieren nicht; unpersistierte Arbeit heißt `PERSISTENCE_GAP`, unausgelieferte `DELIVERY_GAP` — und Lücken sind stehende Verpflichtungen, keine Logzeilen.
+23. Unterbrechungen sind begrenzt, denn Fragen aus Bequemlichkeit sind auch eine Form von Drückebergerei — aber Sicherheit übersteuert Autonomie immer: destruktive Aktionen, Credentials und freigabepflichtige Schritte stoppen jede Nachtschicht.
+24. Die Learnings jedes Runs werden Constraints des nächsten Plans: Die Verfassung lernt.
+25. Kurz: anhalten können, beweisen müssen, ehrlich Buch führen, jeden Run abschließen — `done` ist ein Beleg, kein Gefühl.
+
+Details, Vertrag und Verfassung: [README.md](README.md) · [ESSENCE.md](ESSENCE.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)

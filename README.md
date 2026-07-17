@@ -22,6 +22,7 @@ issue / free text         + Run Meta (1/3)         feasibility_check            
 
 | Path | Role |
 |------|------|
+| `ESSENCE.md` | The constitution distilled to 25 sentences |
 | `framework/` | **Canonical, platform-neutral core** — the single source of truth |
 | `framework/def-v4.md` | Execution constitution: nine axioms, state machine, truth hierarchy, delivery, quality checks |
 | `framework/plan-contract.md` | What a PLAN.md must contain to be safe to execute |
