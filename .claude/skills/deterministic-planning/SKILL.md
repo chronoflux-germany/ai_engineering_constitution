@@ -1,6 +1,6 @@
 ---
 name: deterministic-planning
-description: Create a DEF-compatible PLAN.md with intake (spec/issue/objective), feasibility proof, checkpoints, source-of-truth selection, objective gates, retry policy, persistence, coverage mapping, delivery declaration, and an end-to-end integration gate. Use when the user says "deterministic planning", "erstelle plan", "plan framework", "DEF planning", or needs an executable plan instead of ad-hoc steps.
+description: Create a DEF-compatible PLAN.md with intake (spec/issue/objective), feasibility proof, checkpoints, source-of-truth selection, objective gates, retry policy, persistence, coverage mapping, delivery declaration, and an end-to-end integration gate. Use when the user asks for it in English or German — e.g. "deterministic planning", "DEF planning", "plan framework" / "erstelle Plan", "plane deterministisch" — or needs an executable plan instead of ad-hoc steps.
 ---
 
 # Deterministic Planning

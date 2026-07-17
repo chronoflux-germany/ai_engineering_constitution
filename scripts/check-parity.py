@@ -46,8 +46,8 @@ SUBSTITUTIONS = {
 }
 
 TRIGGERS = {
-    "deterministic-planning": ["deterministic planning", "erstelle plan", "plan framework", "DEF planning"],
-    "deterministic-execution": ["deterministic execution", "DEF", "AEE", "nightshift", "Nachtschicht", "führe plan aus"],
+    "deterministic-planning": ["deterministic planning", "erstelle Plan", "plane deterministisch", "plan framework", "DEF planning"],
+    "deterministic-execution": ["deterministic execution", "DEF", "AEE", "nightshift", "run the plan", "Nachtschicht", "führe Plan aus"],
 }
 
 FRAMEWORK_FORBIDDEN = re.compile(r"harness|claude|cursor|skill tool|\.claude/|\.cursor/|\bskills?\b", re.I)

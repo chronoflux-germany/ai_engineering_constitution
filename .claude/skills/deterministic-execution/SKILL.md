@@ -1,6 +1,6 @@
 ---
 name: deterministic-execution
-description: Execute a PLAN.md deterministically with feasibility proof, checkpoint gates, bounded retries, source verification, a delivery state, and an end-to-end integration gate. Use when the user says "deterministic execution", "DEF", "AEE", "nightshift", "Nachtschicht", "führe plan aus", or wants autonomous but verifiable step-by-step execution.
+description: Execute a PLAN.md deterministically with feasibility proof, checkpoint gates, bounded retries, source verification, a delivery state, and an end-to-end integration gate. Use when the user asks for it in English or German — e.g. "deterministic execution", "DEF", "AEE", "nightshift", "run the plan" / "Nachtschicht", "führe Plan aus" — or wants autonomous but verifiable step-by-step execution.
 ---
 
 # Deterministic Execution

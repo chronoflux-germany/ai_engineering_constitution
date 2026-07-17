@@ -2,6 +2,8 @@
 
 Proven AI engineering focused on correctness, safety, verification, and operator control. Built from real-world experience, not benchmarks or demos.
 
+*Deutsche Kurzfassung: [README.de.md](README.de.md)*
+
 This repository ships **DEF v4.1** — the Deterministic Execution Framework: a complete, gated lifecycle for AI-driven engineering work. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
 
 ```

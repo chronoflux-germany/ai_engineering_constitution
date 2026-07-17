@@ -1,0 +1,44 @@
+# AI Engineering Constitution — Deutsche Kurzfassung
+
+> Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
+
+Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: einen vollständigen, durch Gates abgesicherten Lebenszyklus für KI-gestützte Engineering-Arbeit. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und eine verpflichtende Mündung **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
+
+```
+QUELLE                    PLAN                      AUSFÜHRUNG                MÜNDUNG
+Spec / Issue /       →    PLAN.md              →    Gated Execution      →    Delivery-State  →  done
+Freitext-Intake           + Run Meta (1/3)          feasibility_check             │
++ max. 5 Klärfragen       + Coverage (AC→Gate)      … integration_gate            ├─ REPORT.md (Ergebnis, Evidenz, Gaps)
++ Constitution/Learnings  + Delivery (Modus+Auth)        ↑    ↓                   ├─ Learnings → def/constitution.md
+                                                    begrenztes Re-Planen          ├─ Git: PR/Merge/Tag oder DELIVERY_GAP
+                                                    (max. 3 Pläne, PLAN.v<k>)     └─ Archiv → run_dir; Root beweisbar leer
+                                                         ↓ bei 3/3
+                                                    DESCOPE|PARTIAL|ABANDON ──────┘  (alle drei durch dasselbe Gate)
+```
+
+## Die Bausteine
+
+- **Checkpoint** (CP1…CPn): die Ausführungseinheit des Frameworks — eine *Haltelinie*: An ihrem Gate muss die Ausführung anhalten und darf erst bei bestandenem, binärem Werkzeug-Beweis weiterfahren.
+- **Gate**: ein ausführbares, read-only/idempotentes Kommando mit binärem PASS-Kriterium — nie „sieht gut aus".
+- **current_task.md**: die einzige kanonische Zustandsdatei; sie benennt jederzeit den exakten Fortsetzungspunkt (Resume-fähig nach jedem Abbruch).
+- **Delivery (die Mündung)**: der Pflicht-Endzustand jedes Runs — Bericht, autorisierte Git-Auslieferung, Archivierung, Learnings. `done` ist ausschließlich durch dieses Gate erreichbar.
+
+## Kernprinzipien (unverhandelbar)
+
+1. **Objektive Gates** — jeder Schritt wird von einem Werkzeug binär validiert.
+2. **Wahrheitshierarchie** — Live-Abfrage > Konfiguration > Dokumentation; eine Annahme ist nie alleinige Basis. Funktionale Gesundheit schlägt Prozess-Liveness: `active` ist nicht gesund, wenn Logs oder Requests widersprechen.
+3. **Begrenzte Wiederholung** — max. 3 Retries pro Gate, max. 3 Planversionen pro Run; danach erzwungene, protokollierte Nutzerentscheidung (Descope | Teilabnahme | Abbruch).
+4. **Eine Zustandsdatei** — `current_task.md` im Repo-Root.
+5. **Kulmination** — Erfolg, Teilerfolg und Abbruch münden alle durch dasselbe Delivery-Gate.
+6. **Persistenz-Ehrlichkeit** — keine unautorisierten Commits; Lücken werden als `PERSISTENCE_GAP`/`DELIVERY_GAP` protokolliert und bleiben stehende Verpflichtungen.
+7. **Sicherheit schlägt Autonomie** — destruktive Aktionen, Credentials und freigabepflichtige Aktionen stoppen die Ausführung immer, auch in der Nachtschicht.
+
+## Installation (Kurzform)
+
+- **Cursor**: `.cursor/rules/`, `framework/` und `AGENTS.md` ins Projekt-Root kopieren. Die Rules greifen automatisch bei passenden Anfragen („erstelle Plan", „führe Plan aus", „Nachtschicht" — oder englisch).
+- **Claude Code**: `.claude/skills/`, `framework/`, `AGENTS.md` und `CLAUDE.md` ins Projekt-Root kopieren. Aufruf per `/deterministic-planning` und `/deterministic-execution` (ab der nächsten Session) oder per Trigger-Phrase.
+- **Mit [spec-kit](https://github.com/github/spec-kit)**: `specs/NNN-slug/spec.md` ist die ranghöchste Intake-Quelle; der Run archiviert ins selbe Feature-Verzeichnis. Ausschlussregel: ein Feature-Verzeichnis mit `PLAN.md` gehört DEF, eines mit `tasks.md` gehört spec-kit — nie beides.
+
+Beide Adapter sind inhaltsidentisch — mechanisch bewiesen durch `python3 scripts/check-parity.py`.
+
+Details, Vertrag und Verfassung: [README.md](README.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)

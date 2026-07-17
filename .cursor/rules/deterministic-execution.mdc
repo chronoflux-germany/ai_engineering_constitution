@@ -1,5 +1,5 @@
 ---
-description: Deterministic execution (DEF v4.1). Apply when the user says "deterministic execution", "DEF", "AEE", "nightshift", "Nachtschicht", "führe plan aus", or wants autonomous but verifiable step-by-step execution of an existing PLAN.md with checkpoint gates, bounded retries, a delivery state, and an end-to-end integration gate.
+description: Deterministic execution (DEF v4.1). Apply when the user asks for it in English or German — e.g. "deterministic execution", "DEF", "AEE", "nightshift", "run the plan" / "Nachtschicht", "führe Plan aus" — or wants autonomous but verifiable step-by-step execution of an existing PLAN.md with checkpoint gates, bounded retries, a delivery state, and an end-to-end integration gate.
 globs:
 alwaysApply: false
 ---

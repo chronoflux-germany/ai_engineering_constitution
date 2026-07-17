@@ -1,5 +1,5 @@
 ---
-description: Deterministic planning (DEF v4.1). Apply when the user says "deterministic planning", "erstelle plan", "plan framework", "DEF planning", or needs an executable PLAN.md with intake, feasibility proof, checkpoints, objective gates, coverage mapping, delivery declaration, and an end-to-end integration gate instead of ad-hoc steps.
+description: Deterministic planning (DEF v4.1). Apply when the user asks for it in English or German — e.g. "deterministic planning", "DEF planning", "plan framework" / "erstelle Plan", "plane deterministisch" — or needs an executable PLAN.md with intake, feasibility proof, checkpoints, objective gates, coverage mapping, delivery declaration, and an end-to-end integration gate instead of ad-hoc steps.
 globs:
 alwaysApply: false
 ---
