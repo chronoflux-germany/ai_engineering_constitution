@@ -2,10 +2,10 @@
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
 
-Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: einen vollständigen, durch Gates abgesicherten Lebenszyklus für KI-gestützte Engineering-Arbeit. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und eine verpflichtende Mündung **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
+Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: einen vollständigen, durch Gates abgesicherten Lebenszyklus für KI-gestützte Engineering-Arbeit. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
 
 ```
-QUELLE                    PLAN                      AUSFÜHRUNG                MÜNDUNG
+QUELLE                    PLAN                      AUSFÜHRUNG                DELIVERY
 Spec / Issue /       →    PLAN.md              →    Gated Execution      →    Delivery-State  →  done
 Freitext-Intake           + Run Meta (1/3)          feasibility_check             │
 + max. 5 Klärfragen       + Coverage (AC→Gate)      … integration_gate            ├─ REPORT.md (Ergebnis, Evidenz, Gaps)
@@ -21,7 +21,7 @@ Freitext-Intake           + Run Meta (1/3)          feasibility_check           
 - **Checkpoint** (CP1…CPn): die Ausführungseinheit des Frameworks — eine *Haltelinie*: An ihrem Gate muss die Ausführung anhalten und darf erst bei bestandenem, binärem Werkzeug-Beweis weiterfahren.
 - **Gate**: ein ausführbares, read-only/idempotentes Kommando mit binärem PASS-Kriterium — nie „sieht gut aus".
 - **current_task.md**: die einzige kanonische Zustandsdatei; sie benennt jederzeit den exakten Fortsetzungspunkt (Resume-fähig nach jedem Abbruch).
-- **Delivery (die Mündung)**: der Pflicht-Endzustand jedes Runs — Bericht, autorisierte Git-Auslieferung, Archivierung, Learnings. `done` ist ausschließlich durch dieses Gate erreichbar.
+- **Delivery**: der Pflicht-Endzustand jedes Runs — Bericht, autorisierte Git-Auslieferung, Archivierung, Learnings. `done` ist ausschließlich durch dieses Gate erreichbar.
 
 ## Kernprinzipien (unverhandelbar)
 
@@ -29,7 +29,7 @@ Freitext-Intake           + Run Meta (1/3)          feasibility_check           
 2. **Wahrheitshierarchie** — Live-Abfrage > Konfiguration > Dokumentation; eine Annahme ist nie alleinige Basis. Funktionale Gesundheit schlägt Prozess-Liveness: `active` ist nicht gesund, wenn Logs oder Requests widersprechen.
 3. **Begrenzte Wiederholung** — max. 3 Retries pro Gate, max. 3 Planversionen pro Run; danach erzwungene, protokollierte Nutzerentscheidung (Descope | Teilabnahme | Abbruch).
 4. **Eine Zustandsdatei** — `current_task.md` im Repo-Root.
-5. **Kulmination** — Erfolg, Teilerfolg und Abbruch münden alle durch dasselbe Delivery-Gate.
+5. **Kulmination** — Erfolg, Teilerfolg und Abbruch laufen alle durch dasselbe Delivery-Gate.
 6. **Persistenz-Ehrlichkeit** — keine unautorisierten Commits; Lücken werden als `PERSISTENCE_GAP`/`DELIVERY_GAP` protokolliert und bleiben stehende Verpflichtungen.
 7. **Sicherheit schlägt Autonomie** — destruktive Aktionen, Credentials und freigabepflichtige Aktionen stoppen die Ausführung immer, auch in der Nachtschicht.
 
