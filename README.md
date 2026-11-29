@@ -60,7 +60,7 @@ Planning fixes the objective source (spec > issue > free text), clears ambiguity
 
 ## Provenance
 
-Built and battle-tested at [talentpark.tech](https://www.talentpark.tech) — where controlled execution is the product promise, this is the engineering constitution behind it. DEF grew out of production use and was hardened through multiple rounds of adversarial multi-agent review: independent finder/verifier panels hunted contradictions (state-machine dead ends, crash-window gaps, authorization circularities, counter-laundering paths), and every confirmed finding was fixed and re-verified before release. Known, accepted limitations are documented as such in the framework files rather than hidden.
+Built and battle-tested at [maerkische.works](https://maerkische.works) — where controlled execution is the product promise, this is the engineering constitution behind it. DEF grew out of production use and was hardened through multiple rounds of adversarial multi-agent review: independent finder/verifier panels hunted contradictions (state-machine dead ends, crash-window gaps, authorization circularities, counter-laundering paths), and every confirmed finding was fixed and re-verified before release. Known, accepted limitations are documented as such in the framework files rather than hidden.
 
 ## License
 
@@ -68,4 +68,4 @@ See [LICENSE](LICENSE).
 
 ---
 
-Maintained by Tommy Sauermann — AI Systems & Infrastructure, [talentpark.tech](https://www.talentpark.tech)
+Maintained by Tommy Sauermann — AI Systems & Infrastructure, [maerkische.works](https://maerkische.works)

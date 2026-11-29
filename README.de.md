@@ -73,4 +73,4 @@ Details, Vertrag und Verfassung: [README.md](README.md) · [ESSENCE.md](ESSENCE.
 
 ---
 
-Entwickelt und im Produktionseinsatz erprobt bei [talentpark.tech](https://www.talentpark.tech). Maintainer: Tommy Sauermann — AI Systems & Infrastructure.
+Entwickelt und im Produktionseinsatz erprobt bei [maerkische.works](https://maerkische.works). Maintainer: Tommy Sauermann — AI Systems & Infrastructure.
