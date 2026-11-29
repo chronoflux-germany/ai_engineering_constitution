@@ -2,7 +2,7 @@
 
 Proven AI engineering focused on correctness, safety, verification, and operator control. Built from real-world experience, not benchmarks or demos.
 
-> **Instructions don't replace tools.** An agent can read a rule and still break it; a gate can't be talked out of its verdict. Every rule here is meant to end up where every run passes — a template, a checker, a CI gate. And every gate needs proof that it bites: a known fault it catches.
+> **Instructions don't replace tools.** An agent can read a rule and still break it; a gate can't be talked out of its verdict. Every rule here is meant to end up where every run passes — a template, a checker, a CI gate. And every gate needs proof that it bites: a known fault it catches. → [What enforces it here](OPERATING.md#what-enforces-it-here)
 
 *Deutsche Kurzfassung: [README.de.md](README.de.md)*
 
@@ -52,6 +52,8 @@ issue / free text         + Run Meta (1/3)         feasibility_check            
 | `AGENTS.md` | Always-on entry point: lifecycle summary and the seven non-negotiable invariants |
 | `CLAUDE.md` | One-line import of `AGENTS.md`, so Claude Code auto-loads the same always-on constitution Cursor does |
 | `scripts/check-parity.py` | Content-parity gate (see below) |
+| `examples/publish-gate/` | Example of an enforcing tool: publish gate with positive control, leak scan and read-back, plus the test that proves it bites |
+| `.github/workflows/gates.yml` | Runs the parity gate and the publish-gate test on every push |
 
 ## Content parity — a gate, not a promise
 
@@ -61,7 +63,7 @@ Both platforms get **identical content**; only the format differs. This is an en
 python3 scripts/check-parity.py
 ```
 
-The gate strips frontmatter from each adapter pair, applies the exact whitelist of allowed platform phrasings (e.g. "skill"/"Skill tool" ↔ "rule"/`@Cursor Rules`), and requires a zero diff — plus platform-neutral `framework/` docs, identical trigger phrases in both frontmatters, and intact `@framework/` references. Any one-sided edit fails the gate. Run it before every push (or wire it into CI).
+The gate strips frontmatter from each adapter pair, applies the exact whitelist of allowed platform phrasings (e.g. "skill"/"Skill tool" ↔ "rule"/`@Cursor Rules`), and requires a zero diff — plus platform-neutral `framework/` docs, identical trigger phrases in both frontmatters, and intact `@framework/` references. Any one-sided edit fails the gate. It runs in CI on every push (`.github/workflows/gates.yml`).
 
 The framework core (contract, constitution, templates) lives once in `framework/`; the adapters carry only the operating procedure and platform phrasing.
 

@@ -2,7 +2,7 @@
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
 
-> **Anweisungen ersetzen keine Werkzeuge.** Ein Agent kann eine Regel lesen und sie trotzdem brechen; ein Gate lässt sich sein Urteil nicht ausreden. Jede Regel hier soll dort landen, wo jeder Lauf vorbeikommt — in einer Vorlage, einem Prüfer, einem CI-Gate. Und jedes Gate braucht den Beweis, dass es greift: einen bekannten Fehler, den es fängt.
+> **Anweisungen ersetzen keine Werkzeuge.** Ein Agent kann eine Regel lesen und sie trotzdem brechen; ein Gate lässt sich sein Urteil nicht ausreden. Jede Regel hier soll dort landen, wo jeder Lauf vorbeikommt — in einer Vorlage, einem Prüfer, einem CI-Gate. Und jedes Gate braucht den Beweis, dass es greift: einen bekannten Fehler, den es fängt. → [Was das bei uns erzwingt](OPERATING.md#what-enforces-it-here)
 
 **v5 — vom einen disziplinierten Agenten zum Team von Agenten, das denselben Standard hält.**
 

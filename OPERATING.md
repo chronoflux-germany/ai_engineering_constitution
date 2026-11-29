@@ -63,3 +63,26 @@ And check regularly that your watcher is still alive. It ends at the first event
 ## Shared names
 
 Agents do not invent IDs, abbreviations or type codes. Names come from one registry; new types enter as proposals and are never self-activated.
+
+## What enforces it here
+
+Instructions don't replace tools. These are the rules from this document that a tool enforces in our own setup — and the evidence that each tool bites. A row appears here only with evidence. The tools are specific to our stack; what transfers is the pairing of rule, tool and proof.
+
+| Rule | Enforced by | Evidence that it bites |
+|------|-------------|------------------------|
+| "Done" needs green required checks | A CI check verifies every `review:gate` label and removes it while required checks are missing, running or red | It removes premature labels in daily operation — and taught us that its verdict lives in its text, not its exit code ([B3](CASEBOOK.md#b3--same-exit-code-opposite-verdicts)) |
+| A fix comes with proof | Acceptance runs the new test against the base and against the change: red before, green after. A test already green on the base is rejected | It rejected a correct build twice because its test sat in an old file with unrelated green cases — strict enough to hurt |
+| Tests are never deleted, removed or skipped | A ratchet in CI; the only way past it is a `Ratchet-Override:` reason that stays in the log | It has stopped our own PRs; getting past it means writing the reason into the permanent history |
+| Public writes need a human's explicit word | The agent harness's permission classifier | Publishing this very repository: it refused a publish that followed a question, and allowed it after an explicit "publish" |
+| Drafts never reach the public repository | Repository ruleset: no branch except `main` can be created | A probe push of a new branch was rejected — *creations being restricted* |
+| Nothing internal leaks into public | [`examples/publish-gate`](examples/publish-gate/) — positive control, exclusion check, leak scan, read-back | Its test plants six faults — leaks in a file, a word and a commit message, a broken term list, a failing gate, a push that never lands — and expects each to stop the run. Six deliberate defects in the gate itself are each caught by that test. It runs in CI. |
+| Cursor and Claude Code adapters stay identical | [`scripts/check-parity.py`](scripts/check-parity.py), in CI | A one-sided edit to one adapter fails it with *content drift* |
+
+### Still instruction, not tool
+
+We keep this list on purpose — each item is a candidate for the next tool:
+
+- **Reading the diff, not the description** — review judgement; no tool checks what a reviewer read.
+- **Watcher properties** — every watcher is built to the four rules above; nothing verifies a new one.
+- **Inbox pull and evidenced triage** — prompted by instructions, not forced by a gate.
+- **Shared names** — repositories that run a drift check against the registry enforce it; everywhere else it is an instruction.
