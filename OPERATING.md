@@ -1,6 +1,6 @@
 # Operating Model — many agents, one standard
 
-DEF governs one run. This document governs the space between runs: how several agents — and one human — hand work to each other without losing the proof.
+The Deterministic Execution Framework (DEF) governs one run. This document governs the space between runs: how several agents — and one human — hand work to each other without losing the proof.
 
 It is a reference distilled from operation, not an installable component. Adapt names, labels and tools to your own stack. The failures behind the most important rules are in [CASEBOOK.md](CASEBOOK.md).
 

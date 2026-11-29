@@ -1,6 +1,6 @@
 # The Essence
 
-The constitution distilled: 25 sentences for the single run (DEF v4.1), and 12 learned while running many agents side by side (v5). This is the spirit; the operative contract lives in [framework/](framework/) and [OPERATING.md](OPERATING.md), the failures behind it in [CASEBOOK.md](CASEBOOK.md). German version for human readers: [README.de.md](README.de.md).
+The constitution distilled: 25 sentences for the single run (the Deterministic Execution Framework, DEF v4.1), and 12 learned while running many agents side by side (v5). This is the spirit; the operative contract lives in [framework/](framework/) and [OPERATING.md](OPERATING.md), the failures behind it in [CASEBOOK.md](CASEBOOK.md). German version for human readers: [README.de.md](README.de.md).
 
 ## Part I — The single run
 

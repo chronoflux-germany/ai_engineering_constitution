@@ -11,7 +11,7 @@ Version 4.1 answered one question: how does a single AI agent take one change fr
 | Layer | Where | Answers |
 |-------|-------|---------|
 | **Essence** | [ESSENCE.md](ESSENCE.md) | The spirit in 37 sentences — 25 for the single run, 12 learned in operation |
-| **Execution core — DEF v4.1** | [framework/](framework/) + adapters | How one agent runs one change to a provable, delivered end |
+| **Execution core — Deterministic Execution Framework (DEF) v4.1** | [framework/](framework/) + adapters | How one agent runs one change to a provable, delivered end |
 | **Operating model** | [OPERATING.md](OPERATING.md) | How many agents hand work to each other — and to a human — without losing proof |
 | **Casebook** | [CASEBOOK.md](CASEBOOK.md) | The failures behind the rules, anonymized |
 
