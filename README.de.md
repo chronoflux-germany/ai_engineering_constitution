@@ -2,6 +2,18 @@
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
 
+**v5 — vom einen disziplinierten Agenten zum Team von Agenten, das denselben Standard hält.**
+
+Version 4.1 beantwortete eine Frage: Wie bringt ein einzelner KI-Agent eine Änderung vom Auftrag bis zu einem beweisbar ausgelieferten Ende? Seitdem arbeiten bei uns viele Agenten nebeneinander — sie planen, bauen, prüfen und mergen, jeden Tag, seit Monaten. Der Ausführungskern ist unverändert. Was wir gelernt haben, liegt darum herum:
+
+- **[OPERATING.md](OPERATING.md)** — das Betriebsmodell: Rollen, Übergabe per Label statt Zuruf, Freigabe an genau einen Commit gebunden, Beobachter statt Nachfragen, Kanäle zwischen Agenten.
+- **[CASEBOOK.md](CASEBOOK.md)** — die Fallsammlung: echte Fehlschläge, anonymisiert, und die Regel, die aus jedem entstanden ist.
+- **[ESSENCE.md](ESSENCE.md)** — die Essenz, jetzt in 37 Sätzen: 25 für den einzelnen Run, 12 aus dem Betrieb.
+
+Regeln ohne ihre Fehlschläge lesen sich wie Meinungen. Die Fallsammlung ist der Grund, warum diese keine sind.
+
+## Der Ausführungskern
+
 Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: operative Disziplin für KI-gestützte Engineering-Arbeit, als vollständiger, durch Gates abgesicherter Lebenszyklus. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
 
 ```
@@ -41,7 +53,9 @@ Freitext-Intake           + Run Meta (1/3)          feasibility_check           
 
 Beide Adapter sind inhaltsidentisch — mechanisch bewiesen durch `python3 scripts/check-parity.py`.
 
-## Die Essenz in 25 Sätzen
+## Die Essenz in 37 Sätzen
+
+### Teil I — Der einzelne Run
 
 1. Ein KI-Agent darf behaupten, was er will — zählen darf nur, was ein Werkzeug beweist.
 2. Deshalb ist jeder Schritt ein Checkpoint: eine Haltelinie, an der die Ausführung zwingend anhält und erst weiterfährt, wenn ein binäres Gate PASS sagt.
@@ -69,7 +83,22 @@ Beide Adapter sind inhaltsidentisch — mechanisch bewiesen durch `python3 scrip
 24. Die Learnings jedes Runs werden Constraints des nächsten Plans: Die Verfassung lernt.
 25. Kurz: anhalten können, beweisen müssen, ehrlich Buch führen, jeden Run abschließen — `done` ist ein Beleg, kein Gefühl.
 
-Details, Vertrag und Verfassung: [README.md](README.md) · [ESSENCE.md](ESSENCE.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)
+### Teil II — Gelernt im Betrieb
+
+26. Ein Agent beweist seine Schritte; ein Team von Agenten muss auch seine Übergaben beweisen — per Label, nicht per Zuruf.
+27. Eine Freigabe gehört zu genau einem Commit: Wandert der Kopf, fällt die Freigabe.
+28. Wer prüft, liest den Diff, nicht die Beschreibung — und prüft, dass die Tests gelaufen sind, nicht dass sie grün gemeldet wurden.
+29. Ein Test zählt nur, wenn er gelaufen ist, nichts übersprungen hat und rot wird, sobald man einen Fehler in den Quelltext einbaut.
+30. Eine leere Antwort beweist nichts, solange dieselbe Abfrage nicht einen bekannten Treffer findet; eine Liste ohne genanntes Limit ist eine Stichprobe, keine Zählung.
+31. Gemergt ist nicht ausgerollt, und ausgerollt ist nicht wirksam — ob etwas „live" ist, beantwortet nur das laufende System.
+32. Ein Gate, das eine Ausnahme braucht, misst das Falsche: Eine Kennzahl mit Ventil ist disqualifiziert, nicht entschuldigt.
+33. Eine Regel, die gewirkt hat, gehört an die Stelle, die jeder Lauf passiert — Vorlage, Prüfer, Gate —, niemals in jemandes Gedächtnis.
+34. „Ich kann das nicht" ist eine Behauptung wie jede andere: einmal messen und das Scheitern zitieren.
+35. Beobachter schweigen, solange nichts passiert, und filtern nie das Ereignis, auf das sie warten — und ein toter Beobachter meldet seinen Tod nie.
+36. Freigabepflichtige Aktionen werden nie zwischen Agenten weitergereicht; sie werden zu einem einzigen Gate für den Menschen gebündelt.
+37. Kurz: viele Hände, ein Standard — die offenen PRs sind die Warteschlange, die Wahrheit liegt auf der Platte, und der Mensch entscheidet nur, was nur ein Mensch entscheiden kann.
+
+Details, Vertrag und Verfassung: [README.md](README.md) · [ESSENCE.md](ESSENCE.md) · [OPERATING.md](OPERATING.md) · [CASEBOOK.md](CASEBOOK.md) · [framework/plan-contract.md](framework/plan-contract.md) · [framework/def-v4.md](framework/def-v4.md)
 
 ---
 
