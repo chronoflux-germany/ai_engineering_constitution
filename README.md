@@ -2,6 +2,8 @@
 
 Proven AI engineering focused on correctness, safety, verification, and operator control. Built from real-world experience, not benchmarks or demos.
 
+> **Instructions don't replace tools.** An agent can read a rule and still break it; a gate can't be talked out of its verdict. Every rule here is meant to end up where every run passes — a template, a checker, a CI gate. And every gate needs proof that it bites: a known fault it catches.
+
 *Deutsche Kurzfassung: [README.de.md](README.de.md)*
 
 **v5 — from one disciplined agent to a team of agents that holds the same standard.**

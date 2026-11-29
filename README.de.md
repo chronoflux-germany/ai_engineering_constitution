@@ -2,6 +2,8 @@
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
 
+> **Anweisungen ersetzen keine Werkzeuge.** Ein Agent kann eine Regel lesen und sie trotzdem brechen; ein Gate lässt sich sein Urteil nicht ausreden. Jede Regel hier soll dort landen, wo jeder Lauf vorbeikommt — in einer Vorlage, einem Prüfer, einem CI-Gate. Und jedes Gate braucht den Beweis, dass es greift: einen bekannten Fehler, den es fängt.
+
 **v5 — vom einen disziplinierten Agenten zum Team von Agenten, das denselben Standard hält.**
 
 Version 4.1 beantwortete eine Frage: Wie bringt ein einzelner KI-Agent eine Änderung vom Auftrag bis zu einem beweisbar ausgelieferten Ende? Seitdem arbeiten bei uns viele Agenten nebeneinander — sie planen, bauen, prüfen und mergen, jeden Tag, seit Monaten. Der Ausführungskern ist unverändert. Was wir gelernt haben, liegt darum herum:
