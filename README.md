@@ -15,7 +15,7 @@ Version 4.1 answered one question: how does a single AI agent take one change fr
 | Layer | Where | Answers |
 |-------|-------|---------|
 | **Essence** | [ESSENCE.md](ESSENCE.md) | The spirit in 37 sentences — 25 for the single run, 12 learned in operation |
-| **Execution core — Deterministic Execution Framework (DEF) v4.1** | [framework/](framework/) + adapters | How one agent runs one change to a provable, delivered end |
+| **Execution core — Deterministic Execution Framework (DEF), unchanged since v4.1** | [framework/](framework/) + adapters | How one agent runs one change to a provable, delivered end |
 | **Operating model** | [OPERATING.md](OPERATING.md) | How many agents hand work to each other — and to a human — without losing proof |
 | **Casebook** | [CASEBOOK.md](CASEBOOK.md) | The failures behind the rules, anonymized |
 
@@ -23,7 +23,7 @@ Rules without their failures read like opinions. The casebook is why these aren'
 
 ## The execution core
 
-This repository ships **DEF v4.1** — the Deterministic Execution Framework: operational discipline for AI-driven engineering, as a complete, gated lifecycle. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
+This repository ships **DEF v5** — the Deterministic Execution Framework. Its execution core is unchanged since v4.1: operational discipline for AI-driven engineering, as a complete, gated lifecycle. It closes the gap most agent frameworks leave open at both ends: a verifiable intake before planning, and a mandatory culmination — the delivery stage — after execution — every run ends as an archived, reported outcome with learnings that feed the next run. No run ends in an open loop.
 
 ```
 SOURCE                    PLAN                     EXECUTION                DELIVERY

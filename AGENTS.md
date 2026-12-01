@@ -1,4 +1,4 @@
-# AI Engineering Constitution — DEF v4.1
+# AI Engineering Constitution — DEF v5
 
 This repository defines the **Deterministic Execution Framework (DEF)**: substantial changes run as a gated lifecycle with objective evidence at every step, and every run ends in an archived, reported outcome — never in an open loop.
 

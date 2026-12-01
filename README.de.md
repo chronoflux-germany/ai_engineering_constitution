@@ -18,7 +18,7 @@ Regeln ohne ihre Fehlschläge lesen sich wie Meinungen. Die Fallsammlung ist der
 
 ## Der Ausführungskern
 
-Dieses Repository liefert **DEF v4.1** — das Deterministic Execution Framework: operative Disziplin für KI-gestützte Engineering-Arbeit, als vollständiger, durch Gates abgesicherter Lebenszyklus. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
+Dieses Repository liefert **DEF v5** — das Deterministic Execution Framework. Sein Ausführungskern ist seit v4.1 unverändert: operative Disziplin für KI-gestützte Engineering-Arbeit, als vollständiger, durch Gates abgesicherter Lebenszyklus. Es schließt die Lücke, die die meisten Agenten-Frameworks an beiden Enden offen lassen: einen prüfbaren Intake **vor** der Planung und einen verpflichtenden Abschluss (die Delivery-Phase) **nach** der Ausführung — jeder Run endet als archiviertes, berichtetes Ergebnis mit Learnings für den nächsten Run. Kein Run endet in einer offenen Schleife.
 
 ```
 QUELLE                    PLAN                      AUSFÜHRUNG                DELIVERY
