@@ -1,3 +1,5 @@
+![AI Engineering Constitution v5 — from one disciplined agent to a team of agents: governance, determinism, verification, operator control](assets/banner.png)
+
 # AI Engineering Constitution
 
 Proven AI engineering focused on correctness, safety, verification, and operator control. Built from real-world experience, not benchmarks or demos.

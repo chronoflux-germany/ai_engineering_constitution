@@ -1,3 +1,5 @@
+![AI Engineering Constitution v5 — from one disciplined agent to a team of agents: governance, determinism, verification, operator control](assets/banner.png)
+
 # AI Engineering Constitution — Deutsche Kurzfassung
 
 > Kanonisch ist die englische [README.md](README.md) samt der Dokumente in `framework/` — Agenten arbeiten mit den englischen Quellen. Diese Seite ist die Kurzübersicht für menschliche Leser.
